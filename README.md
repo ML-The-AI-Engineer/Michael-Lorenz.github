@@ -1,7 +1,7 @@
-# ML The AI Engineer - Michael Lorenz, M.Sc. Energy & Environment Technology (KIT)
+# ML The AI Engineer - Michael Lorenz, Dipl.-Ing. (KIT)
 # Cognitive Technologist & Strategic Innovator
 
-Welcome to the official GitHub profile of **Michael Lorenz**, M.Sc. Energy & Environment Technology (KIT), an engineer and technologist with a strong focus on artificial intelligence, battery technology, digital twin infrastructure, and cognitive system design.
+Welcome to the official GitHub profile of **Michael Lorenz**, Dipl.-Ing. (KIT), an engineer and technologist with a strong focus on artificial intelligence, battery technology, digital twin infrastructure, and cognitive system design.
 
 Driven by curiosity, sustainability, and the pursuit of long-term value, I build bridges between **engineering, AI innovation**, and **strategic systems thinking**. My work combines cloud-native technologies, intelligent infrastructures, and data-centric engineering methods with a deep interest in **human-AI collaboration**, **open science**, and **future-proof design principles**.
 
@@ -151,13 +151,13 @@ I'm especially passionate about developing **AI-powered frameworks** that integr
 
 - **Spotify Podcast Creator** - Michael Lorenz AI & Strategy  
   https://creators.spotify.com/pod/show/michaellorenz/
-- **Spotify Podcast (Substack Feed)** - Michael Lorenz, M.Sc. Energy & Environment Technology (KIT)  Podcast 
+- **Spotify Podcast (Substack Feed)** - Michael Lorenz, Dipl.-Ing. (KIT)  Podcast 
   https://open.spotify.com/show/6cLgxVrLctWP9GlQabfkel
 - **Spotify Podcast** - Welcome to Michael Lorenz – The Podcast on AI, Digital Strategy and Future Technologies! Podcast 
   https://open.spotify.com/show/3HfSiy4rE680CiC5rXug2F
 - **Spotify Podcast RSS Feed** - Welcome to Michael Lorenz – The Podcast on AI, Digital Strategy and Future Technologies! 
   https://anchor.fm/s/10295b2f0/podcast/rss
-- **Substack Podcast RSS Feed** - Michael Lorenz M.Sc. Energy  
+- **Substack Podcast RSS Feed** - Michael Lorenz, Dipl.-Ing. (KIT)  
   https://api.substack.com/feed/podcast/4336081.rss
 - **YouTube** - ML & AI  
   https://www.youtube.com/@ML_and_AI
@@ -173,7 +173,7 @@ I'm especially passionate about developing **AI-powered frameworks** that integr
   https://www.amazon.de/Michael-Lorenz-Environment-Technology-Podcast/dp/B0F6KCW1JG
 - **Amazon Music Profile** - Creator Page  
   https://music.amazon.de/profiles/@michael-lorenz
-- **Apple Podcast (Substack RSS)** - Michael-Lorenz M.Sc. Energy Podcast  
+- **Apple Podcast (Substack RSS)** - Michael-Lorenz, Dipl.-Ing. (KIT), Podcast  
   https://podcasts.apple.com/us/podcast/michael-lorenz-m-sc-energy-podcast/id1812199274
 - **SoundCloud** - AI & Tech Audio Clips  
   https://soundcloud.com/michael-lorenz-ai/
